@@ -1,0 +1,26 @@
+{
+  "name": "claude-agent-sdk-opentelemetry-hooks",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Zero-configuration OpenTelemetry tracing for Claude Agent SDK using declarative hooks",
+  "main": "lib/index.ts",
+  "exports": {
+    ".": "./lib/index.ts"
+  },
+  "keywords": [
+    "claude",
+    "agent-sdk",
+    "opentelemetry",
+    "tracing",
+    "observability",
+    "hooks"
+  ],
+  "author": "Ken Collins",
+  "license": "MIT",
+  "dependencies": {
+    "@opentelemetry/api": "^1.9.0",
+    "@opentelemetry/sdk-trace-node": "^2.2.0",
+    "@opentelemetry/resources": "^1.28.0",
+    "@opentelemetry/semantic-conventions": "^1.28.0"
+  }
+}
